@@ -1,6 +1,8 @@
 # Skill license
 
-This skill’s protocol, references, and accompanying documentation are provided under CC BY-NC-ND 4.0, consistent with the book’s content license. This is not the MIT license for code snippets in the book.
+Copyright (c) 2026 Charles Tao
+
+This skill’s protocol, references, and accompanying documentation are provided under CC BY-NC-ND 4.0, consistent with the book’s content license. This is not the MIT license for code snippets in the book. The book’s manuscripts are published under the same content license at https://github.com/Charlie0113-T/ai-era-programming-guide. The books website’s source code and brand assets are all rights reserved and are not part of this package.
 
 Attribution: Charles Tao, 《AI 时代的编程指南》, https://books.stickmancharles.com/
 

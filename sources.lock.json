@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-09-12",
+  "reviewedAt": "2026-09-27",
   "sources": [
     {
       "path": "books/AI时代的编程指南-01-看懂地图.md",
@@ -99,7 +99,7 @@
     },
     {
       "path": "LICENSE-CONTENT.md",
-      "sha256": "8c37e2abfed03c3bdbc4082d61fbce61e13a62b52ca65687a36c29b49ace64d5",
+      "sha256": "13dc22a71ff36bfa59e9c7a56de513a280dc3a1973673d927f36db399051e7ed",
       "references": []
     }
   ]

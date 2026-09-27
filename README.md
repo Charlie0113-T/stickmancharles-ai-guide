@@ -6,7 +6,7 @@
 
 从你正在做的项目开始，和 AI 一起看懂、动手、验证。
 
-`Agent Skills` · `v1.0.0` · `CC BY-NC-ND 4.0`
+`Agent Skills` · `v1.0.1` · `CC BY-NC-ND 4.0`
 
 [阅读原书](https://books.stickmancharles.com/) · [工作协议](SKILL.md) · [知识来源](sources.md) · [许可](LICENSE.md)
 
@@ -16,7 +16,7 @@
 
 A project-first AI coding guide for helping learners understand, build, debug, and operate real software projects with an AI agent.
 
-**easycode** 是 Stickman Charles《AI 时代的编程指南》的 Agent 操作协议。它围绕你的游戏、网站、脚本或应用完成实际工作，并解释值得理解的那一点。适用于兼容 Agent Skills 的 Codex、Claude Code、Cursor 等环境；实际权限与工具由宿主提供。
+**easycode** 是 Charles Tao《AI 时代的编程指南》的 Agent 操作协议。它围绕你的游戏、网站、脚本或应用完成实际工作，并解释值得理解的那一点。适用于兼容 Agent Skills 的 Codex、Claude Code、Cursor 等环境；实际权限与工具由宿主提供。
 
 ## ⚡ 安装
 
@@ -91,7 +91,7 @@ Inspect → Explain → Act → Verify → Teach
 
 ## 许可
 
-协议、references 和随附文档采用 **CC BY-NC-ND 4.0**，完整条款见 [LICENSE.md](LICENSE.md)。署名：Charles Tao，《AI 时代的编程指南》。公开发布不改变非商业使用和禁止演绎再分发等许可条件；品牌资产不在授权范围内。
+协议、references 和随附文档采用 **CC BY-NC-ND 4.0**，完整条款见 [LICENSE.md](LICENSE.md)。署名：Charles Tao，《AI 时代的编程指南》。公开发布不改变非商业使用和禁止演绎再分发等许可条件；品牌资产不在授权范围内。书稿另有公开仓库 [Charlie0113-T/ai-era-programming-guide](https://github.com/Charlie0113-T/ai-era-programming-guide)。
 
 ---
 

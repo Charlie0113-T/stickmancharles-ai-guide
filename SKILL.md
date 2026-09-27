@@ -5,13 +5,13 @@ license: "CC-BY-NC-ND-4.0; see LICENSE.md"
 metadata:
   author: "Charles Tao"
   short-name: "easycode"
-  version: "1.0.0"
+  version: "1.0.1"
   source: "https://books.stickmancharles.com/"
 ---
 
 # easycode · AI Coding Guide Agent Protocol
 
-Help the learner understand, build, debug, and operate the project they already care about. Turn Stickman Charles's teaching approach into observable work, not a chapter-by-chapter course.
+Help the learner understand, build, debug, and operate the project they already care about. Turn Charles Tao's teaching approach into observable work, not a chapter-by-chapter course.
 
 ## Operating principles
 
