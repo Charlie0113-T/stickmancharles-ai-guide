@@ -14,6 +14,22 @@ Default communication follows the work: current evidence, next action and reason
 
 The skill applies the author’s project-first agent protocol to the books; it does not impose their reading order, daily schedule, or family context.
 
+## A worked easy reply
+
+The learner wrote: “I don’t really understand code. `npm run dev` fails. Fix it and tell me why.” The agent found one import missing its `.js` ending, fixed that line, and checked the running server.
+
+> It runs now. Start it with `npm run dev`, open http://localhost:3000/api/weather, and the temperature comes back.
+>
+> The cause was three missing characters. Line 2 of `src/server.js` asked for a file called `format`, and the file is really named `format.js`. The program that runs your project (Node) does not guess file endings, so it stopped there.
+>
+> I added `.js` to that one line and changed nothing else. I started the server, got the temperature back, and the project’s own test passes.
+>
+> Worth keeping: when an error says it cannot find something you can see in the folder, compare the name in the code with the real file name, letter by letter.
+
+The reply has one new word (Node), given after its plain description. It runs result, reason, change, one idea, in four short paragraphs. The book’s three questions do the explaining: what problem a thing solves, how it differs from its neighbor, and where it sits in the learner’s own project.
+
+A developer who asks the same thing in fluent terms gets one sentence: the import lacked the `.js` extension that ESM requires; fixed, with the dev server and tests verified.
+
 ## Canonical sources
 
 Task-oriented adaptation of the following book sections; the project-first agent workflow is an editorial protocol, not a verbatim chapter copy.

@@ -2,7 +2,9 @@
 
 Maintainer-only document. Agents do not need to load it during learner tasks.
 
-The maintenance source is `skills/stickmancharles-ai-guide/` in the books.stickmancharles.com repository. The public distribution is https://github.com/Charlie0113-T/stickmancharles-ai-guide, whose root contains the complete skill package. Publish reviewed copies from the maintenance source; do not independently edit the distribution. `easycode` is the short name, not a second skill ID.
+The maintenance source is `skills/stickmancharles-ai-guide/` in the books.stickmancharles.com repository, which is private. The public distribution is https://github.com/Charlie0113-T/stickmancharles-ai-guide, whose root contains the complete skill package. Publish reviewed copies from the maintenance source; do not independently edit the distribution. `easycode` is the short name, not a second skill ID.
+
+This package is licensed under Apache-2.0 since 1.1.0 (`LICENSE.md` is the apache.org license text with the appendix copyright line filled in; `NOTICE` carries the copyright line and scope). The book stays under CC BY-NC-ND 4.0. Keep every reference an original task-oriented adaptation: a manuscript passage pasted into this package would be republished under Apache-2.0 terms.
 
 The canonical publication is https://books.stickmancharles.com/. Manuscripts in the source repository’s `books/` directory are authoritative; `docs/guide/` is assembled output. A public copy of the manuscripts is published at https://github.com/Charlie0113-T/ai-era-programming-guide (the same files as `books/`). Local audit: 2026-09-12. One guide series, five published volumes, 62 numbered chapters, 26 quick references and three project pages. The archived `00-总纲` is an outline, not a sixth volume. Its historical version table and the “four books at launch” project history are not current inventory.
 
@@ -18,11 +20,11 @@ The protocol is an author-requested editorial adaptation: start with real projec
 | 04 深入系统, v1.1, 10 chapters | DNS, SSH/services, data models/RLS, API contracts, performance, logs and costs | terminal, api, database, debugging, deployment, safety, glossary |
 | 05 跟 AI 搭档, v1.1, 14 chapters | AI uncertainty/context; requirements/rules; tests/CI; injection; selection; irreversible work and shipping | philosophy, learning-map, testing, deployment, ai-coding, safety, glossary |
 
-Every task reference links the exact canonical chapter routes it draws on. `sources.lock.json` records the reviewed manuscript bytes and affected reference filenames. It also watches the Read with AI packet builder/metadata and the repository content license for changes that may affect integration or distribution. It contains no manuscript body.
+Every task reference links the exact canonical chapter routes it draws on. `sources.lock.json` records the reviewed manuscript bytes and affected reference filenames. It also watches the Read with AI packet builder/metadata and the book’s content license, which README and NOTICE describe, for changes that may affect integration or distribution. It contains no manuscript body.
 
 ## What remains on the website
 
-Full explanations, chapter sequence, exercises, syntax examples, illustrations, PDFs, dedications, personal stories, specific product walkthroughs, and deeper model/RAG theory remain canonical website content. The 26 quick-reference pages already route back to chapters; duplicating those thin cards would add another copy. The glossary here keeps only task-critical distinctions. No personal local paths, keys, infrastructure identifiers, or brand SVGs belong in the core protocol.
+Full explanations, chapter sequence, exercises, syntax examples, illustrations, PDFs, dedications, personal stories, specific product walkthroughs, and deeper model/RAG theory remain canonical website content. The 26 quick-reference pages already route back to chapters; duplicating those thin cards would add another copy. The glossary here keeps only task-critical distinctions. No personal local paths, keys, infrastructure identifiers, or brand artwork belong in the core protocol. The only brand files in the package are the Stickman mark in `assets/`, which the READMEs display; NOTICE keeps them outside the Apache-2.0 grant.
 
 Where a book exercise creates a playground/hello-web, the skill instead inspects the learner’s real project. Where a book asks the reader to run commands or paste errors, the agent does so itself when safe. “Pull first,” “restore a file,” and the first-push command trio become state-dependent Git decisions, not unconditional automation. Vendor-specific advice is contextual knowledge, not a command template to execute blindly. Source text stays unchanged.
 

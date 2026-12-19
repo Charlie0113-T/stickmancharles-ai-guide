@@ -1,0 +1,20 @@
+easycode (stickmancharles-ai-guide)
+Copyright 2026 Charles Tao
+
+Licensed under the Apache License, Version 2.0. The full text is in LICENSE.md.
+
+This skill adapts the teaching approach of the book series
+《AI 时代的编程指南》 (The AI-Era Programming Guide) by Charles Tao.
+https://books.stickmancharles.com/
+
+The book is a separate work and is not covered by this license. Its
+manuscripts are published under CC BY-NC-ND 4.0, and the code snippets
+inside the book under MIT, at
+https://github.com/Charlie0113-T/ai-era-programming-guide
+Links from this package to book chapters do not change the book's license.
+
+The name "Stickman Charles" and the Stickman mark are brand assets. The
+image files in assets/ are that mark. They are all rights reserved, are not
+licensed under the Apache License, and are included only so that this
+package's README can display them. No trademark rights are granted (see
+Section 6 of the License).
